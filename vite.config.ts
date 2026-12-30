@@ -4,6 +4,7 @@ import { tanstackRouter } from "@tanstack/router-plugin/vite";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  base: "/new-year-2027/",
   plugins: [
     tanstackRouter({ target: "react", autoCodeSplitting: true }),
     react(),
