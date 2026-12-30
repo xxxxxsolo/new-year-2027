@@ -7,7 +7,7 @@ import "./styles.css";
 
 const router = createRouter({
   routeTree,
-  basepath: import.meta.env.BASE_URL.replace(/\/$/, ""),
+  basepath: "/new-year-2027",
 });
 
 declare module "@tanstack/react-router" {
